@@ -113,26 +113,27 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
       <p>AI-powered thumbnail generation web application built with TypeScript for creating engaging visual assets.</p>
       <p>
         <code>TypeScript</code> <code>AI</code> &nbsp;&bull;&nbsp;
-        <a href="https://thumbnailio.vercel.app/"><b>Live Demo &#8599;</b></a>
+        <a href="https://thumbnailio.vercel.app"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
-        <td width="50%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/vvk079/TrackPrice">TrackPrice</a></h3>
       <p>Web application for tracking prices with a live deployed frontend.</p>
       <p>
         <code>JavaScript</code> &nbsp;&bull;&nbsp;
-        <a href="https://dealbee.vercel.app/"><b>Live Demo &#8599;</b></a>
+        <a href="https://track-price-gamma.vercel.app"><b>Live Demo &#8599;</b></a>
       </p>
-        </td>
-        <td width="50%" valign="top">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/vvk079/portfolio_withAi_ChatBot">Portfolio with AI Chatbot</a></h3>
       <p>Interactive developer portfolio integrated with an AI chatbot assistant.</p>
       <p>
         <code>TypeScript</code> <code>AI</code> &nbsp;&bull;&nbsp;
-        <a href="https://mevvk.vercel.app/"><b>Live Demo &#8599;</b></a>
+        <a href="https://portfolio-with-ai-chat-bot.vercel.app"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
-  </tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vvk079/skillnest-course-platform">SkillNest Course Platform</a></h3>
       <p>Full-stack MERN course platform featuring authentication, course management, enrollment system, and an admin dashboard.</p>
