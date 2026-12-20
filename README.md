@@ -109,36 +109,6 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/vvk079/skillnest-course-platform">SkillNest Course Platform</a></h3>
-      <p>Full-stack MERN course platform featuring authentication, course management, enrollment system, and an admin dashboard.</p>
-      <p>
-        <code>JavaScript</code> <code>MERN</code> &nbsp;&bull;&nbsp;
-        <a href="https://skillnest-course-platform.vercel.app"><b>Live Demo &#8599;</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/vvk079/thumbnailio">Thumbnailio</a></h3>
-      <p>AI-powered thumbnail generation web application built with TypeScript for creating engaging visual assets.</p>
-      <p>
-        <code>TypeScript</code> <code>AI</code> &nbsp;&bull;&nbsp;
-        <a href="https://thumbnailio.vercel.app"><b>Live Demo &#8599;</b></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/vvk079/zomato-clone">Zomato Clone</a></h3>
-      <p>Full-stack food ordering web application built with JavaScript.</p>
-      <p><code>JavaScript</code> <code>Full Stack</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/vvk079/bill-split">Bill Splitter</a></h3>
-      <p>Expense management and bill-splitting application.</p>
-      <p><code>React</code> <code>Expense Management</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/vvk079/TrackPrice">TrackPrice</a></h3>
       <p>Web application for tracking prices with a live deployed frontend.</p>
       <p>
@@ -153,6 +123,36 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
         <code>TypeScript</code> <code>AI</code> &nbsp;&bull;&nbsp;
         <a href="https://portfolio-with-ai-chat-bot.vercel.app"><b>Live Demo &#8599;</b></a>
       </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vvk079/thumbnailio">Thumbnailio</a></h3>
+      <p>AI-powered thumbnail generation web application built with TypeScript for creating engaging visual assets.</p>
+      <p>
+        <code>TypeScript</code> <code>AI</code> &nbsp;&bull;&nbsp;
+        <a href="https://thumbnailio.vercel.app"><b>Live Demo &#8599;</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vvk079/skillnest-course-platform">SkillNest Course Platform</a></h3>
+      <p>Full-stack MERN course platform featuring authentication, course management, enrollment system, and an admin dashboard.</p>
+      <p>
+        <code>JavaScript</code> <code>MERN</code> &nbsp;&bull;&nbsp;
+        <a href="https://skillnest-course-platform.vercel.app"><b>Live Demo &#8599;</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vvk079/zomato-clone">Zomato Clone</a></h3>
+      <p>Full-stack food ordering web application built with JavaScript.</p>
+      <p><code>JavaScript</code> <code>Full Stack</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vvk079/bill-split">Bill Splitter</a></h3>
+      <p>Expense management and bill-splitting application.</p>
+      <p><code>React</code> <code>Expense Management</code></p>
     </td>
   </tr>
   <tr>
