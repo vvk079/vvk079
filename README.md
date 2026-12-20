@@ -113,7 +113,7 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
       <p>Web application for tracking prices with a live deployed frontend.</p>
       <p>
         <code>JavaScript</code> &nbsp;&bull;&nbsp;
-        <a href="https://track-price-gamma.vercel.app"><b>Live Demo &#8599;</b></a>
+        <a href="https://thumbnailio.vercel.app/"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
