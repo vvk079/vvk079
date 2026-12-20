@@ -2,7 +2,7 @@
 
 <!-- HERO BANNER -->
 <!-- HERO BANNER -->
-<img src="./assets/banner.jpg" alt="Vivek Shekhawat — Full Stack Developer" width="100%" />
+<img src="./assets/Playful Full Stack Developer Banner.png" alt="Vivek Shekhawat — Full Stack Developer" width="100%" />
 
 <br /><br />
 
