@@ -1,7 +1,8 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/banner.svg" alt="Vivek Shekhawat — Full Stack Developer" width="100%" />
+<!-- HERO BANNER -->
+<img src="./assets/banner.jpg" alt="Vivek Shekhawat — Full Stack Developer" width="100%" />
 
 <br /><br />
 
