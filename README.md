@@ -116,8 +116,7 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
         <a href="https://thumbnailio.vercel.app/"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
-      <tr>
-    <td width="50%" valign="top">
+        <td width="50%" valign="top">
       <h3><a href="https://github.com/vvk079/TrackPrice">TrackPrice</a></h3>
       <p>Web application for tracking prices with a live deployed frontend.</p>
       <p>
