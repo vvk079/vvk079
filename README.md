@@ -109,11 +109,11 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/vvk079/TrackPrice">TrackPrice</a></h3>
-      <p>Web application for tracking prices with a live deployed frontend.</p>
+      <h3><a href="https://github.com/vvk079/thumbnailio">Thumbnailio</a></h3>
+      <p>AI-powered thumbnail generation web application built with TypeScript for creating engaging visual assets.</p>
       <p>
-        <code>JavaScript</code> &nbsp;&bull;&nbsp;
-        <a href="https://dealbee.vercel.app/"><b>Live Demo &#8599;</b></a>
+        <code>TypeScript</code> <code>AI</code> &nbsp;&bull;&nbsp;
+        <a href="https://thumbnailio.vercel.app/"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -127,13 +127,13 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/vvk079/thumbnailio">Thumbnailio</a></h3>
-      <p>AI-powered thumbnail generation web application built with TypeScript for creating engaging visual assets.</p>
+      <h3><a href="https://github.com/vvk079/TrackPrice">TrackPrice</a></h3>
+      <p>Web application for tracking prices with a live deployed frontend.</p>
       <p>
-        <code>TypeScript</code> <code>AI</code> &nbsp;&bull;&nbsp;
-        <a href="https://thumbnailio.vercel.app/"><b>Live Demo &#8599;</b></a>
+        <code>JavaScript</code> &nbsp;&bull;&nbsp;
+        <a href="https://dealbee.vercel.app/"><b>Live Demo &#8599;</b></a>
       </p>
-    </td>
+        </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vvk079/skillnest-course-platform">SkillNest Course Platform</a></h3>
       <p>Full-stack MERN course platform featuring authentication, course management, enrollment system, and an admin dashboard.</p>
