@@ -139,7 +139,6 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
       <p>Full-stack MERN course platform featuring authentication, course management, enrollment system, and an admin dashboard.</p>
       <p>
         <code>JavaScript</code> <code>MERN</code> &nbsp;&bull;&nbsp;
-        
       </p>
     </td>
   </tr>
