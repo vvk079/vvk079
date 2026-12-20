@@ -113,7 +113,7 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
       <p>AI-powered thumbnail generation web application built with TypeScript for creating engaging visual assets.</p>
       <p>
         <code>TypeScript</code> <code>AI</code> &nbsp;&bull;&nbsp;
-        <a href="https://thumbnailio.vercel.app/"><b>Live Demo &#8599;</b></a>
+        <a href="https://thumbnailio.vercel.app"><b>Live Demo &#8599;</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -138,7 +138,7 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
       <h3><a href="https://github.com/vvk079/skillnest-course-platform">SkillNest Course Platform</a></h3>
       <p>Full-stack MERN course platform featuring authentication, course management, enrollment system, and an admin dashboard.</p>
       <p>
-        <code>JavaScript</code> <code>MERN</code> &nbsp;&bull;&nbsp;
+        <code>JavaScript</code> <code>MERN</code>
       </p>
     </td>
   </tr>
@@ -217,11 +217,11 @@ I'm **Vivek Shekhawat**, a Full Stack Developer and Software Engineer with a **B
 <div align="center">
 
 <a href="https://github.com/vvk079">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vvk079&bg_color=0b0d17&color=cbd5e1&line=3b82f6&point=06b6d4&area=true&area_color=7c3aed&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+  <img width="100%" src="https://ghchart.rshah.org/7c3aed/vvk079" alt="Vivek Shekhawat's GitHub Contribution Graph" />
 </a>
 
 <br />
-<sub><i>If any external analytics card is temporarily rate-limited, view live stats directly on <a href="https://github.com/vvk079">github.com/vvk079</a>.</i></sub>
+<sub><i>If any external analytics card is temporarily unavailable, view live stats directly on <a href="https://github.com/vvk079">github.com/vvk079</a>.</i></sub>
 
 </div>
 
